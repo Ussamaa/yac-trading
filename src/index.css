@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  @font-face {
+    font-family: "Eina";
+    src: url("/fonts/Eina02-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Eina";
+    src: url("/fonts/Eina02-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Eina";
+    src: url("/fonts/Eina02-SemiBold.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Eina";
+    src: url("/fonts/Eina02-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  :root {
+    --font-eina: "Eina", sans-serif;
+  }
+}
+
+.font-eina {
+  font-family: "Eina", sans-serif;
+}
+
+.font-eina-light {
+  font-family: "Eina", sans-serif;
+  font-weight: 300;
+}
+
+.font-eina-regular {
+  font-family: "Eina", sans-serif;
+  font-weight: 400;
+}
+
+.font-eina-semibold {
+  font-family: "Eina", sans-serif;
+  font-weight: 600;
+}
+
+.font-eina-bold {
+  font-family: "Eina", sans-serif;
+  font-weight: 700;
+}
